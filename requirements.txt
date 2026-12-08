@@ -1,0 +1,6 @@
+streamlit>=1.40
+groq>=0.30
+gTTS>=2.5
+Pillow>=10.1
+pypdf>=5.0
+imageio-ffmpeg>=0.5
